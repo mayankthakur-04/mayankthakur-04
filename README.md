@@ -40,8 +40,15 @@ Deep Learning, FastAPI (in more depth) and AWS.
 
 Data Analyst, Junior Data Scientist and Machine Learning / AI-ML opportunities where I can contribute to real data work and keep learning.
 
-### My GitHub stats
+### Tech stack
 
-![Mayank's GitHub stats](https://github-readme-stats.vercel.app/api?username=mayankthakur-04&show_icons=true&theme=radical)
-
-![Most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mayankthakur-04&layout=compact&theme=radical)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
