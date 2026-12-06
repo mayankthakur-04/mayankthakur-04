@@ -4,8 +4,8 @@ Hi, I'm Mayank. I'm a final-year B.Tech Computer Science and Engineering student
 
 ### Reach me on
 
-- LinkedIn: [mayank-thakur](https://www.linkedin.com/in/mayank-thakur-9b626b276/)
-- Kaggle: [mayankthakur04](https://www.kaggle.com/mayankthakur04)
+- My Profile on LinkedIn: [mayank-thakur](https://www.linkedin.com/in/mayank-thakur-9b626b276/)
+- My Contribution in Data Science on Kaggle: [mayankthakur04](https://www.kaggle.com/mayankthakur04)
 - Email: mt2320940@gmail.com
 
 ### What I work with
