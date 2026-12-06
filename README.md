@@ -52,3 +52,7 @@ Data Analyst, Junior Data Scientist and Machine Learning / AI-ML opportunities w
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+### Words that describes me
+
+Self-Motivated, Hardworking and focused
